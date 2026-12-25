@@ -82,3 +82,7 @@ Se todos os testes passarem, os comandos `assert` não apresentam mensagens de e
 ## Objetivo de aprendizado
 
 Este projeto foi desenvolvido como exercício de programação em Python, com foco em decomposição de problemas, organização de funções, leitura e validação de dados, tratamento de exceções, testes automatizados e refatoração.
+
+## Melhorias futuras
+
+- Permitir que o usuário escolha o arquivo CSV pelo terminal.
